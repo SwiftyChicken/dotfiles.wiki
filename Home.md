@@ -3,8 +3,8 @@ Welcome to the dotfiles wiki! I will work in the near future on this wiki. The g
 
 P.S. If you have any questions, feel free to ask. 😄
 
-~~~text
-<center><b>チ	キ	ン	ナ	ゲ	ッ	ト</b>
+<pre>
+<center> <b>チ	キ	ン	ナ	ゲ	ッ	ト</b>
      #####                                                         
    ##     #                  ##     #####       ##                 
   ##    ###   #       #            ##    #      ##                 
@@ -20,4 +20,4 @@ P.S. If you have any questions, feel free to ask. 😄
  ##    ##                                             ###          
    ####                                                            
 <b>C	H	I	C	K	E	N</b></center>
-~~~
+</pre>
