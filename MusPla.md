@@ -7,12 +7,19 @@ Although Spotify client is terrible with a window manager but other alternatives
 Best option would be owning my music locally instead of streaming them and using a much better music player.
 
 ## Packages
-- ### required:
-	- [spotify-dev](https://aur.archlinux.org/packages/spotify-dev/)
-	- [spicetify-cli](https://github.com/khanhas/spicetify-cli/)
-	- [spicetify-themes](https://github.com/morpheusthewhite/spicetify-themes)
+### required:
+- [spotify-dev](https://aur.archlinux.org/packages/spotify-dev/)
+- [spicetify-cli](https://github.com/khanhas/spicetify-cli/)
+- [spicetify-themes](https://github.com/morpheusthewhite/spicetify-themes)
+### optional:
+- #### Notifications with Dunst
+    - [dunst]()
 
 ## Installation
+### main setup:
+<++>
+
+### Notifications with Dunst:
 <++>
 
 ## Troubleshoot
