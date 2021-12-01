@@ -1,4 +1,5 @@
-# Keybindings
+# Hotkey Daemon ([sxhkd](https://github.com/baskerville/sxhkd))
+## About
 I catogarise my keybindings in 3 groups: **wm controls**, **mediakeys** and **applications.**  
 
 The **wm controls** are all the hotkeys that help controlling windows and desktops.  
@@ -10,7 +11,8 @@ The **applications** hotkeys spawn or toggle the hide flag for a specific applic
 Those hotkeys always start with <kbd>Alt Gr</kbd> or you can start a chord chain with <kbd>Alt</kbd> + <kbd>A</kbd> (to open applications with one hand easier).  
 
 
-#### WM CONTROLS
+## Keybindings
+### WM CONTROLS
 | HOTKEYS | COMMANDS |
 | ---     | ---      |
 | <kbd>Alt</kbd> + <kbd>R</kbd> | Reload **bspwm** config |
