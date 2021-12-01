@@ -2,21 +2,21 @@
 
 ##### [CORE]
 
-[_/Display Manager/_](./core-disMan)  
-[_/Window Manager/_](./core-winMan)  
-[_/Hotkey Daemon/_](./core-hotDae)  
-[_/Notification Daemon/_](./core-notDae)  
-[_/Status Bar/_](./core-staBar)  
+[_/Display Manager/_](./disMan)  
+[_/Window Manager/_](./winMan)  
+[_/Hotkey Daemon/_](./hotDae)  
+[_/Notification Daemon/_](./notDae)  
+[_/Status Bar/_](./staBar)  
 
 ##### [CONSOLE]
 
-[_/Terminal/_](./term-ter.md)  
-[_/Shell/_](./term-she)  
+[_/Terminal/_](./ter)  
+[_/Shell/_](./she)  
 
 ##### [APPLICATIONS]
 
-[_/Editor/_](./app-edi)  
-[_/File Manager/_](./app-filMan)  
-[_/Browser/_](./app-bro)  
-[_/Music Player/_](./app-musPla)  
-[_/Video Player/_](./app-vidPla)  
+[_/Editor/_](./edi)  
+[_/File Manager/_](./filMan)  
+[_/Browser/_](./bro)  
+[_/Music Player/_](./musPla)  
+[_/Video Player/_](./vidPla)  
