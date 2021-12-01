@@ -5,7 +5,7 @@ It's a minimalistic display manager that's simple to setup.
 
 ## Packages
 - ### required:
-	-[ly](https://github.com/nullgemm/ly)
+	- [ly](https://github.com/nullgemm/ly)
 - ### alternative:
 	- [ly-reloaded](https://github.com/SartoxSoftware/ly-reloaded)
 - ### optional:
