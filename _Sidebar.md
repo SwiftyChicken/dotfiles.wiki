@@ -3,7 +3,7 @@
 ##### [CORE]
 
 [_/Display Manager/_](./Core:-Display-Manager)  
-[_/Window Manager/_](./Core:-Window-Manage)  
+[_/Window Manager/_](./Core:-Window-Manager)  
 [_/Hotkey Daemon/_](./Core:-Hotkey-Daemon)  
 [_/Notification Daemon/_](./Core:-Notifiction-Daemon)  
 [_/Status Bar/_](./Core:-Status-Bar)  
