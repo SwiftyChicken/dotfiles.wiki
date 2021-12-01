@@ -5,7 +5,7 @@
 [_/Display Manager/_](./Core:-Display-Manager)  
 [_/Window Manager/_](./Core:-Window-Manager)  
 [_/Hotkey Daemon/_](./Core:-Hotkey-Daemon)  
-[_/Notification Daemon/_](./Core:-Notifiction-Daemon)  
+[_/Notification Daemon/_](./Core:-Notification-Daemon)  
 [_/Status Bar/_](./Core:-Status-Bar)  
 
 ##### [CONSOLE]
