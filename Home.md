@@ -22,19 +22,30 @@ I will assume that you have installed my repo in your home directory.
 Just after a clean Arch install and having followed the first 3 sections of [General recommendations](https://wiki.archlinux.org/title/General_recommendations).  
 
 First make sure your user login shell is `/bin/bash`.
+
 ```sh
 grep "^$USER" /etc/passwd| cut -d':' -f7
 ```
 The reason for using bash over zsh is because the tty doesn't support glyphs making my zsh prompt unreadable when login into a tty.  
 In case you did set the user login shell to zsh:
+
 ```sh
 usermod -s /bin/bash <username>
 ```
-Now that you have setup your login shell, it's time to install the Desktop Server, [Window Manager](./Core:-Window-Manager) and [Hotkey Daemon](./Core:-Hotkey-Daemon).
+Now that you have setup your login shell, it's time to install the [Desktop Server](https://archlinux.org/packages/extra/x86_64/xorg-server/), [X initialisation program](https://archlinux.org/packages/extra/x86_64/xorg-xinit/) [Window Manager](./Core:-Window-Manager), [Hotkey Daemon](./Core:-Hotkey-Daemon) and a [Terminal](./Console:-Terminal).
+The terminal is needed to be able to continue setting rest up in bspwm.
+To do this, just install it with `pacman` as such:
 
+```sh
+sudo pacman -S xorg-server xorg-xinit bspwm sxkbd
+```
+
+<++>
 ## Packages Overview
 | Package name | Repository | Needed for |
 | ---          | ---        | ---        |
 | <++>         | <++>       | <++>       |
 | <++>         | <++>       | <++>       |
 
+## Future plans
+<++>
