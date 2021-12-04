@@ -30,7 +30,7 @@ In case you did set the user login shell to zsh:
 ```sh
 usermod -s /bin/bash <username>
 ```
-Now that you have setup your login shell, it's time to install the [Desktop Server](), [Window Manager]() and [Keyboard Daemon]().
+Now that you have setup your login shell, it's time to install the Desktop Server, [Window Manager](./Core:-Window-Manager) and [Hotkey Daemon](./Core:-Hotkey-Daemon).
 
 ## Packages Overview
 | Package name | Repository | Needed for |
