@@ -20,3 +20,7 @@
 [_/Browser/_](./Applications:-Browser)  
 [_/Music Player/_](./Applications:-Music-Player)  
 [_/Video Player/_](./Applications:-Video-Player)  
+
+##### [EXTRA]
+
+[_/Gallery/_](./Extra:-Gallery)  
