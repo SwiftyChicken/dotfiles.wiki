@@ -71,7 +71,7 @@ To do the same use the following command:
 mkdir -p ~/Do{cuments,wnloads} ~/Music ~/Pictures ~/Videos
 ```
 
-#### 3.3 Moving the needed configurations.
+#### 3.3 Moving the needed configurations and scripts.
 Now you only need to move the needed configurations to the right place.
 Here I will assume that you have installed my dotfiles in your home directory.
 If not make sure you do it now.  
@@ -86,6 +86,22 @@ First make sure you have git installed on your system: <code>sudo pacman -S git<
 Then simply use `git clone` to download the repositor: <br />
 <code>git clone https://github.com/SwiftyChicken/dotfiles.git ~</code>
 </details>
+<br />
+
+So we will start by first moving the bspwm, sxhkd and xinit configurations files to the right folders.
+We will also make sure the bspwmrc file is executable.
+It's basically a script that mostly use the bspc command to configure bspwm.
+The extrnal_rules script located in the bspwm config folder should obviously also be executable.  
+
+To do all this you could execute the following commands:
+
+```bash
+cp -r ~/dotfiles/.config/bspwm/* ~/.config/bspwm/
+chmod +x ~/.config/bspwm/{bspwmrc,external_rules.sh}
+cp -r ~/dotfiles/.config/sxhkd/* ~/.config/sxhkd/
+cp -r ~/dotfiles/.config/X11/* ~/.config/X11/
+```
+
 
 
 ## Packages Overview
